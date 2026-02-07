@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.18",
+    "locomotive-scroll": "^5.0.1",
+    "swiper": "^12.1.0",
+    "tailwindcss": "^4.1.18"
+  }
+}
